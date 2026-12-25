@@ -1,0 +1,21 @@
+Time resolution is 1 ps
+Note: Reset deasserted. Executing array-sum program...
+Time: 22 ns  Iteration: 0  Process: /top_tb/stim_proc  File: C:/Users/ADMIN/BTL_TKS/testbench/top_tb.vhd
+Note: MemWrite: Addr=64 Data=3
+Time: 55 ns  Iteration: 1  Process: /top_tb/monitor_proc  File: C:/Users/ADMIN/BTL_TKS/testbench/top_tb.vhd
+Note: MemWrite: Addr=68 Data=5
+Time: 75 ns  Iteration: 1  Process: /top_tb/monitor_proc  File: C:/Users/ADMIN/BTL_TKS/testbench/top_tb.vhd
+Note: MemWrite: Addr=72 Data=7
+Time: 95 ns  Iteration: 1  Process: /top_tb/monitor_proc  File: C:/Users/ADMIN/BTL_TKS/testbench/top_tb.vhd
+Note: MemWrite: Addr=76 Data=9
+Time: 115 ns  Iteration: 1  Process: /top_tb/monitor_proc  File: C:/Users/ADMIN/BTL_TKS/testbench/top_tb.vhd
+Note: MemWrite: Addr=84 Data=24
+Time: 395 ns  Iteration: 1  Process: /top_tb/monitor_proc  File: C:/Users/ADMIN/BTL_TKS/testbench/top_tb.vhd
+Note: MemWrite: Addr=88 Data=12
+Time: 405 ns  Iteration: 1  Process: /top_tb/monitor_proc  File: C:/Users/ADMIN/BTL_TKS/testbench/top_tb.vhd
+Note: ==================================================
+Time: 522 ns  Iteration: 1  Process: /top_tb/model_proc  File: C:/Users/ADMIN/BTL_TKS/testbench/top_tb.vhd
+Note: TOP_TB PASSED: 6/6 writes correct (Array Sum = 24, Final Result = 12), 50 cycles matched the reference model
+Time: 522 ns  Iteration: 1  Process: /top_tb/model_proc  File: C:/Users/ADMIN/BTL_TKS/testbench/top_tb.vhd
+Note: ==================================================
+Time: 522 ns  Iteration: 1  Process: /top_tb/model_proc  File: C:/Users/ADMIN/BTL_TKS/testbench/top_tb.vhd

@@ -1,0 +1,9 @@
+Time resolution is 1 ps
+Note: Reset released. Running program on the ZedBoard top level...
+Time: 120 ns  Iteration: 0  Process: /arm_tb/stim_proc  File: C:/Users/ADMIN/BTL_TKS/testbench/arm_tb.vhd
+Note: ==================================================
+Time: 1365 ns  Iteration: 0  Process: /arm_tb/stim_proc  File: C:/Users/ADMIN/BTL_TKS/testbench/arm_tb.vhd
+Note: ARM_TB PASSED: all 8 LED display modes and reset behave correctly
+Time: 1365 ns  Iteration: 0  Process: /arm_tb/stim_proc  File: C:/Users/ADMIN/BTL_TKS/testbench/arm_tb.vhd
+Note: ==================================================
+Time: 1365 ns  Iteration: 0  Process: /arm_tb/stim_proc  File: C:/Users/ADMIN/BTL_TKS/testbench/arm_tb.vhd

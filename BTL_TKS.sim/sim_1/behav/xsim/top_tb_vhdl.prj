@@ -1,0 +1,20 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../rtl/alu.vhd" \
+"../../../../rtl/alu_decoder.vhd" \
+"../../../../rtl/main_decoder.vhd" \
+"../../../../rtl/pc_logic.vhd" \
+"../../../../rtl/controller.vhd" \
+"../../../../rtl/pc.vhd" \
+"../../../../rtl/mux.vhd" \
+"../../../../rtl/regfile.vhd" \
+"../../../../rtl/extend.vhd" \
+"../../../../rtl/datapath.vhd" \
+"../../../../rtl/arm.vhd" \
+"../../../../rtl/imem.vhd" \
+"../../../../rtl/dmem.vhd" \
+"../../../../rtl/top.vhd" \
+"../../../../testbench/top_tb.vhd" \
+
+# Do not sort compile order
+nosort
